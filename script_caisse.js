@@ -34,17 +34,17 @@ const produits_marche_de_Noel_alimentation = {
 		prix : 2,
 		image : "chocolat_chaud.png"
 	},
-	"Thé de Noël" : {
-		prix : 2,
-		image : "the.png"
-	},
 	"Vin chaud" : {
 		prix : 3,
 		image : "vin_chaud.png"
 	},
+	"Bonbons" : {
+		prix : 2,
+		image : "bonbon.png"
+	},
 	"Crêpe caramel" : {
 		prix : 2,
-		image : "crepe_caramel.png"
+		image : "crepe_chocolat.png"
 	},
 	"Crêpe chocolat" : {
 		prix : 2,
@@ -58,14 +58,6 @@ const produits_marche_de_Noel_alimentation = {
 		prix : 1,
 		image : "gateau.png"
 	},
-	"Guimauve" : {
-		prix : 3.5,
-		image : "guimauve.png"
-	},
-	"Pâte de fruits" : {
-		prix : 3.5,
-		image : "pate_de_fruits.png"
-	},
 	"Sablé" : {
 		prix : 1.5,
 		image : "sable.png"
@@ -74,29 +66,45 @@ const produits_marche_de_Noel_alimentation = {
 
 // Autre
 const produits_marche_de_Noel_marche = {
-	"Divers 1 €" : {
+	"Pastille jaune" : {
 		prix : 1,
-		image : "marche_de_noel_100.png"
+		image : "pastille_jaune.png"
 	},
-	"Divers 2 €" : {
+	"Pastille rouge" : {
 		prix : 2,
-		image : "marche_de_noel_200.png"
+		image : "pastille_rouge.png"
 	},
-	"Divers 3 €" : {
+	"Pastille orange" : {
 		prix : 3,
-		image : "marche_de_noel_300.png"
+		image : "pastille_orange.png"
 	},
-	"Divers 4 €" : {
+	"Pastille bleue" : {
 		prix : 4,
-		image : "marche_de_noel_400.png"
+		image : "pastille_bleue.png"
 	},
-	"Divers 5 €" : {
+	"Pastille rose" : {
 		prix : 5,
-		image : "marche_de_noel_500.png"
+		image : "pastille_rose.png"
 	},
-	"Divers 6 €" : {
+	"Pastille smiley" : {
 		prix : 6,
-		image : "marche_de_noel_600.png"
+		image : "pastille_smiley.png"
+	},
+	"Pastille dorée" : {
+		prix : 7,
+		image : "pastille_or.png"
+	},
+	"Pastille violette" : {
+		prix : 8,
+		image : "pastille_violette.png"
+	},
+	"Pastille verte" : {
+		prix : 10,
+		image : "pastille_verte.png"
+	},
+	"Pastille Père Noël" : {
+		prix : 15,
+		image : "pere_noel.png"
 	}
 };
 

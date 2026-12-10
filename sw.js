@@ -1,4 +1,4 @@
-const version_application = "2.0.4";
+const version_application = "2.1.0";
 const version_cache = `caisse-APEL-version-${version_application}`;
 
 const urls_pour_cache = [
@@ -28,13 +28,17 @@ const urls_pour_cache = [
 	"./images/formule_galette_crepe.png",
 	"./images/gateau.png",
 	"./images/guimauve.png",
-	"./images/marche_de_noel_100.png",
-	"./images/marche_de_noel_200.png",
-	"./images/marche_de_noel_300.png",
-	"./images/marche_de_noel_400.png",
-	"./images/marche_de_noel_500.png",
-	"./images/marche_de_noel_600.png",
+	"./images/pastille_bleue.png",
+	"./images/pastille_jaune.png",
+	"./images/pastille_or.png",
+	"./images/pastille_orange.png",
+	"./images/pastille_rose.png",
+	"./images/pastille_rouge.png",
+	"./images/pastille_smiley.png",
+	"./images/pastille_verte.png",
+	"./images/pastille_violette.png",
 	"./images/pate_de_fruits.png",
+	"./images/pere_noel.png",
 	"./images/sable.png",
 	"./images/soft.png",
 	"./images/the.png",
