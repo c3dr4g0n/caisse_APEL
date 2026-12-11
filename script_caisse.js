@@ -101,10 +101,6 @@ const produits_marche_de_Noel_marche = {
 	"Pastille Père Noël" : {
 		prix : 15,
 		image : "pere_noel.png"
-	},
-	"Sablé" : {
-		prix : 1.5,
-		image : "sable.png"
 	}
 };
 
